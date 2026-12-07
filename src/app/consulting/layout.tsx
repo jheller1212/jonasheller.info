@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { OG_IMAGE } from "@/lib/seo";
 import { JOB_TITLE } from "@/data/cv";
 
-const siteUrl = "https://www.jonasheller.info";
+const siteUrl = "https://www.jonasheller.de";
 
 export const metadata: Metadata = {
   title: "Consulting & Executive Education — Dr. Jonas Heller",

@@ -112,7 +112,7 @@ export default async function OpenGraphImage() {
                 color: "#60a5fa",
               }}
             >
-              jonasheller.info
+              jonasheller.de
             </div>
           </div>
         </div>

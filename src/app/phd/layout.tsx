@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { OG_IMAGE } from "@/lib/seo";
 
-const siteUrl = "https://www.jonasheller.info";
+const siteUrl = "https://www.jonasheller.de";
 
 export const metadata: Metadata = {
   title: "PhD in Marketing with Dr. Jonas Heller | Maastricht University",

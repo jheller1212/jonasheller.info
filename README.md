@@ -2,7 +2,7 @@
 
 Personal academic website for Dr. Jonas Heller — Tenured Assistant Professor of Marketing at Maastricht University, Co-Founder of DEXLab & LIT Network.
 
-**Live:** [www.jonasheller.info](https://www.jonasheller.info)
+**Live:** [www.jonasheller.de](https://www.jonasheller.de)
 
 ## Tech stack
 

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { ORCID_LAST_SYNCED } from "@/data/publications";
 
-const siteUrl = "https://www.jonasheller.info";
+const siteUrl = "https://www.jonasheller.de";
 
 /**
  * `lastModified` on the publication pages tracks the ORCID sync date, so it

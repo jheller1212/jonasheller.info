@@ -21,7 +21,7 @@ import path from "node:path";
 
 const ORCID_ID = "0000-0002-3214-0724";
 const CONTACT = "contact@jonasheller.info";
-const UA = `jonasheller.info-sync/1.0 (+https://www.jonasheller.info; mailto:${CONTACT})`;
+const UA = `jonasheller.info-sync/1.0 (+https://www.jonasheller.de; mailto:${CONTACT})`;
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(__dirname, "..", "src", "data", "orcid-works.json");

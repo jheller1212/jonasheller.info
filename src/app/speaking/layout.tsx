@@ -3,7 +3,7 @@ import { OG_IMAGE } from "@/lib/seo";
 import { JOB_TITLE } from "@/data/cv";
 import { keynoteTopics } from "@/lib/speakerKit";
 
-const siteUrl = "https://www.jonasheller.info";
+const siteUrl = "https://www.jonasheller.de";
 
 export const metadata: Metadata = {
   title: "Keynote Speaker — AR, VR & AI | Dr. Jonas Heller",

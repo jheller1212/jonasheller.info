@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://www.jonasheller.info";
+export const SITE_URL = "https://www.jonasheller.de";
 
 /**
  * The generated Open Graph card.
