@@ -310,7 +310,7 @@ export default function AcademicPage() {
         >
           <p className="print-datestamp">
             Dr. Jonas Heller — {t("academic.heading")} · {t("academic.generated")} {generatedOn} ·
-            www.jonasheller.info/academic
+            www.jonasheller.de/academic
           </p>
           <p className="mt-4 no-print">
             <Link href="/" style={{ color: "var(--color-accent)" }}>

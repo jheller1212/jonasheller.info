@@ -20,7 +20,7 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-const siteUrl = "https://www.jonasheller.info";
+const siteUrl = "https://www.jonasheller.de";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

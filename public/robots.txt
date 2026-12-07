@@ -47,6 +47,6 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://www.jonasheller.info/sitemap.xml
+Sitemap: https://www.jonasheller.de/sitemap.xml
 
-# Structured summary for answer engines: https://www.jonasheller.info/llms.txt
+# Structured summary for answer engines: https://www.jonasheller.de/llms.txt
